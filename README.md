@@ -1,2 +1,0 @@
-# lucdev-delivery
-lucdev-delivery
